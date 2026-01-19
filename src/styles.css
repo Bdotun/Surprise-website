@@ -1,0 +1,89 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: "Inter", sans-serif;
+  color: #444;
+}
+
+/* 🌸 BACKGROUND */
+.background {
+  position: fixed;
+  inset: 0;
+  background-image:
+    linear-gradient(
+      rgba(255, 235, 240, 0.75),
+      rgba(255, 235, 240, 0.75)
+    ),
+    url("/public/BackgroundImage.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: -1;
+}
+
+/* 💌 CARD */
+.card {
+  max-width: 420px;
+  margin: 90px auto;
+  padding: 36px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 22px;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  animation: fadeIn 1.2s ease;
+}
+
+/* ✨ TEXT */
+h1 {
+  font-family: "Playfair Display", serif;
+  font-weight: 500;
+  color: #b23a6f;
+  margin-bottom: 14px;
+}
+
+p {
+  font-size: 14.8px;
+  line-height: 1.8;
+  margin-bottom: 14px;
+}
+
+strong {
+  display: block;
+  margin-top: 18px;
+  color: #b23a6f;
+  font-weight: 400;
+}
+
+/* 🎀 BUTTON */
+button {
+  margin-top: 18px;
+  background: linear-gradient(135deg, #ff8fb1, #ff5f9e);
+  border: none;
+  color: white;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(255, 95, 158, 0.4);
+}
+
+/* 🌸 ANIMATION */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
